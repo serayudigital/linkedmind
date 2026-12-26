@@ -1,0 +1,204 @@
+{
+  "$comment": "Component weights for the seven LinkedMind scores. Every score is an estimate of quality against written criteria, NOT a prediction of how LinkedIn will distribute the post or what impressions it will earn.",
+  "version": "1.0.0",
+  "scores": {
+    "hook": {
+      "label": "Hook Score",
+      "weight": 0.22,
+      "components": {
+        "promise": {
+          "label": "PROMISE",
+          "weight": 0.3,
+          "basis": "First two lines make one clear promise before 'see more': who it is for, what changes, what it costs."
+        },
+        "specificity": {
+          "label": "SPECIFICITY",
+          "weight": 0.25,
+          "basis": "A number the user owns, a named moment, or a concrete noun. Abstract openings score zero here."
+        },
+        "curiosity": {
+          "label": "CURIOSITY",
+          "weight": 0.2,
+          "basis": "A gap the reader wants closed, without hiding what the post is about."
+        },
+        "brevity": {
+          "label": "BREVITY",
+          "weight": 0.15,
+          "basis": "The opening fits the feed preview. Two short lines beat one long throat-clear."
+        },
+        "honesty": {
+          "label": "HONESTY",
+          "weight": 0.1,
+          "basis": "The post delivers the opening's promise early enough that the tap feels paid."
+        }
+      },
+      "ceiling_rule": "The weakest component caps the score. A promise the post does not keep caps the hook score at 25, however stoppable it looks.",
+      "measured": "Not measured against platform data. The hook score kills vague openings; it does not pick winners among good ones."
+    },
+    "content": {
+      "label": "Content Score",
+      "weight": 0.2,
+      "components": {
+        "value": {
+          "label": "VALUE",
+          "weight": 0.35,
+          "basis": "Does the reader learn something they could not get from the next post in the feed?"
+        },
+        "clarity": {
+          "label": "CLARITY",
+          "weight": 0.3,
+          "basis": "One idea, plain words, white space. Could a peer repeat it back after one read?"
+        },
+        "originality": {
+          "label": "ORIGINALITY",
+          "weight": 0.2,
+          "basis": "A position, a specific experience, or a number that is not stock."
+        },
+        "density": {
+          "label": "DENSITY",
+          "weight": 0.15,
+          "basis": "Every line earns its place. Filler is visible at feed length."
+        }
+      },
+      "ceiling_rule": "A post with no single repeatable idea caps the content score at 40.",
+      "measured": "Judged against the draft itself, never against a benchmark."
+    },
+    "depth": {
+      "label": "Depth Score",
+      "weight": 0.14,
+      "components": {
+        "completion": {
+          "label": "COMPLETION",
+          "weight": 0.35,
+          "basis": "Structure that carries the reader to the end: story beats, slide logic, section promises kept."
+        },
+        "save_worth": {
+          "label": "SAVE_WORTH",
+          "weight": 0.3,
+          "basis": "Something worth saving: a checklist, a framework, a worked example."
+        },
+        "dwell": {
+          "label": "DWELL",
+          "weight": 0.2,
+          "basis": "Substance that rewards slow reading instead of skimming past."
+        },
+        "payoff": {
+          "label": "PAYOFF",
+          "weight": 0.15,
+          "basis": "The ending pays the opening and leaves one usable sentence behind."
+        }
+      },
+      "ceiling_rule": "A carousel whose cover promises what the slides do not teach caps depth at 30.",
+      "measured": "Depth is this platform's retention: finishing, saving, and returning."
+    },
+    "engagement": {
+      "label": "Engagement Score",
+      "weight": 0.14,
+      "components": {
+        "comment_quality": {
+          "label": "COMMENT_QUALITY",
+          "weight": 0.4,
+          "basis": "The ask invites experience, not applause. A peer can answer from their own work."
+        },
+        "reply_room": {
+          "label": "REPLY_ROOM",
+          "weight": 0.25,
+          "basis": "Room left for disagreement and addition; the post is not a closed lecture."
+        },
+        "ask_clarity": {
+          "label": "ASK_CLARITY",
+          "weight": 0.2,
+          "basis": "One ask, stated plainly, matched to the goal."
+        },
+        "no_bait": {
+          "label": "NO_BAIT",
+          "weight": 0.15,
+          "basis": "No bait, no pod behaviour, no 'agree?' stapled to a statement."
+        }
+      },
+      "ceiling_rule": "Engagement bait caps this score at 20, however many comments it might farm.",
+      "measured": "Comment substance is judged, never comment count promised."
+    },
+    "credibility": {
+      "label": "Credibility Score",
+      "weight": 0.14,
+      "components": {
+        "proof": {
+          "label": "PROOF",
+          "weight": 0.4,
+          "basis": "Evidence the user owns: dated numbers, artifacts, roles, named scope."
+        },
+        "precision": {
+          "label": "PRECISION",
+          "weight": 0.25,
+          "basis": "Claims sized exactly to the evidence; no inflation, no borrowed results."
+        },
+        "disclosure": {
+          "label": "DISCLOSURE",
+          "weight": 0.2,
+          "basis": "Paid, affiliate, and employer interests labelled where the reader will see them."
+        },
+        "consistency": {
+          "label": "CONSISTENCY",
+          "weight": 0.15,
+          "basis": "The piece matches the profile, the pillars, and the prohibited-claims file."
+        }
+      },
+      "ceiling_rule": "An undocumented result caps credibility at 15 and trips a FAIL override.",
+      "measured": "Credibility is the LinkedIn currency; this score protects it."
+    },
+    "brand": {
+      "label": "Brand Score",
+      "weight": 0.08,
+      "components": {
+        "voice": {
+          "label": "VOICE",
+          "weight": 0.4,
+          "basis": "Sounds like the person in voice.md, not like the feed average."
+        },
+        "pillar_fit": {
+          "label": "PILLAR_FIT",
+          "weight": 0.3,
+          "basis": "Sits inside a content pillar with proof behind it."
+        },
+        "recognition": {
+          "label": "RECOGNITION",
+          "weight": 0.3,
+          "basis": "A reader who saw last week's post would recognise this one as yours."
+        }
+      },
+      "ceiling_rule": "Off-pillar pieces cap brand at 40 even when they are well written.",
+      "measured": "Consistency is measured against brand memory, not taste."
+    },
+    "conversion": {
+      "label": "Conversion Score",
+      "weight": 0.08,
+      "components": {
+        "next_step": {
+          "label": "NEXT_STEP",
+          "weight": 0.4,
+          "basis": "One next step a reader can actually take: reply, DM, profile, register, apply."
+        },
+        "fit": {
+          "label": "FIT",
+          "weight": 0.3,
+          "basis": "The step matches the reader's stage; a cold reader is not asked to buy."
+        },
+        "friction": {
+          "label": "FRICTION",
+          "weight": 0.3,
+          "basis": "Saying yes is easy and saying no is costless; no pressure mechanics."
+        }
+      },
+      "ceiling_rule": "A pitch with no proof caps conversion at 25.",
+      "measured": "Conversion here means a conversation started honestly, never a promised lead."
+    }
+  },
+  "fail_overrides": [
+    "An unfilled {{placeholder}} in a publishable draft",
+    "A prohibited claim from shared/brand-memory/prohibited-claims.md",
+    "An undocumented result, client, or credential",
+    "Engagement bait or undisclosed paid content",
+    "A connection note or message that pitches in the first breath"
+  ]
+}

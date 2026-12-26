@@ -1,0 +1,54 @@
+{
+  "version": "1.0.0",
+  "note": "First-line shapes for LinkedIn. A shape is a starting point, not a formula to copy; the proof inside must be the user's own.",
+  "types": [
+    {
+      "id": "cost",
+      "label": "The cost",
+      "shape": "I paid {{cost}} for {{thing nobody prices}}.",
+      "when": "The reader feels the same leak and has never named it."
+    },
+    {
+      "id": "confession",
+      "label": "The confession",
+      "shape": "I stopped {{respectable habit}}. Here is what replaced it.",
+      "when": "You changed a practice and can show the replacement."
+    },
+    {
+      "id": "contradiction",
+      "label": "The contradiction",
+      "shape": "{{Common advice}} is why {{the result it promises}} does not happen.",
+      "when": "You have evidence against a default, not just an opinion."
+    },
+    {
+      "id": "scene",
+      "label": "The scene",
+      "shape": "{{A specific moment at work}}. That is when I learned {{lesson}}.",
+      "when": "A career story carries the lesson better than advice."
+    },
+    {
+      "id": "number",
+      "label": "The number",
+      "shape": "{{Your number}} {{units}} taught me {{lesson}}.",
+      "when": "The figure is yours, dated, and checkable."
+    },
+    {
+      "id": "question",
+      "label": "The fair question",
+      "shape": "{{Question a peer can answer from experience}}?",
+      "when": "You genuinely want the room's answers, and will reply to them."
+    },
+    {
+      "id": "checklist",
+      "label": "The checklist promise",
+      "shape": "The {{n}}-point check I run before {{expensive moment}}:",
+      "when": "A carousel or save-worthy list follows immediately."
+    },
+    {
+      "id": "claim",
+      "label": "The plain claim",
+      "shape": "{{Position}} - and the evidence is {{proof}}.",
+      "when": "Thought leadership with receipts, not posture."
+    }
+  ]
+}

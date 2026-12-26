@@ -1,0 +1,46 @@
+{
+  "version": "1.0.0",
+  "note": "What each LinkedIn metric can and cannot tell you. Read your rows against each other; there is no published benchmark for your niche.",
+  "metrics": [
+    {
+      "metric": "impressions",
+      "means": "How many feeds it entered. Distribution, not quality.",
+      "watch": "Compare formats, not single posts."
+    },
+    {
+      "metric": "comments",
+      "means": "The strongest public signal when they carry experience.",
+      "watch": "Count substance before count."
+    },
+    {
+      "metric": "reactions",
+      "means": "A nod. Cheap to give, weak evidence.",
+      "watch": "Never optimise for reactions alone."
+    },
+    {
+      "metric": "reposts",
+      "means": "Someone staked a little reputation on your piece.",
+      "watch": "Rare and meaningful; read who and why."
+    },
+    {
+      "metric": "profile views",
+      "means": "The post made strangers check the person.",
+      "watch": "The bridge metric between content and conversation."
+    },
+    {
+      "metric": "search appearances",
+      "means": "Your headline words match what people type.",
+      "watch": "Moves slowly; judge monthly."
+    },
+    {
+      "metric": "followers",
+      "means": "Slow accumulation of the right room.",
+      "watch": "Who follows matters more than how many."
+    },
+    {
+      "metric": "DMs and calls",
+      "means": "Conversion that started as trust.",
+      "watch": "Record the post that started each one."
+    }
+  ]
+}

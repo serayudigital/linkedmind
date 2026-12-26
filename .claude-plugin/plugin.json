@@ -1,0 +1,23 @@
+{
+  "name": "linkedmind",
+  "description": "LinkedIn intelligence and agent skills for Claude: a brand-memory-backed orchestrator, seven-dimension scoring for posts, carousels, articles and profiles, a post linter, connection and comment playbooks, and a quality control pipeline that runs before anything is published.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Serayu Digital",
+    "url": "https://github.com/serayudigital"
+  },
+  "homepage": "https://github.com/serayudigital/linkedmind",
+  "repository": "https://github.com/serayudigital/linkedmind",
+  "license": "MIT",
+  "keywords": [
+    "linkedin",
+    "personal-branding",
+    "thought-leadership",
+    "b2b",
+    "career",
+    "networking",
+    "scoring",
+    "brand",
+    "marketing"
+  ]
+}

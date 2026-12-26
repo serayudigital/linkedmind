@@ -1,0 +1,26 @@
+{
+  "version": "1.0.0",
+  "note": "Depth devices: how a piece earns finishing, saving, and returning on LinkedIn.",
+  "devices": [
+    {
+      "device": "story beats",
+      "how": "Moment, tension, turn, lesson. Each beat short enough to read on a phone."
+    },
+    {
+      "device": "slide logic",
+      "how": "One idea per slide, each slide ends with a reason to swipe, last slide pays the cover."
+    },
+    {
+      "device": "section promises",
+      "how": "Article headings state conclusions, so a skimmer still leaves with the argument."
+    },
+    {
+      "device": "save artifact",
+      "how": "A checklist, table, or template the reader keeps. Saves are depth made visible."
+    },
+    {
+      "device": "comment thread",
+      "how": "The author replies with additions, turning comments into a second half of the post."
+    }
+  ]
+}

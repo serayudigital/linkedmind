@@ -1,0 +1,49 @@
+{
+  "version": "1.0.0",
+  "total": 100,
+  "note": "Weighted checks for li-profile. Score the profile a stranger sees after one post, not the one the owner imagines.",
+  "items": [
+    {
+      "id": "photo_banner",
+      "label": "Photo and banner read at feed size",
+      "weight": 10,
+      "check": "Face clear in a small circle; banner says who you help, not just a logo."
+    },
+    {
+      "id": "headline",
+      "label": "Headline is a searchable promise",
+      "weight": 20,
+      "check": "Role plus who you help plus proof words a buyer or hiring manager types; no keyword stuffing."
+    },
+    {
+      "id": "about_opening",
+      "label": "About opens with the reader's problem",
+      "weight": 15,
+      "check": "First lines before expansion name the reader and the outcome, in first person."
+    },
+    {
+      "id": "featured",
+      "label": "Featured proves the headline",
+      "weight": 15,
+      "check": "One artifact a stranger can open: post, document, talk, or offer page that matches the promise."
+    },
+    {
+      "id": "experience_proof",
+      "label": "Experience carries outcomes",
+      "weight": 15,
+      "check": "Roles list scope and results the user can defend, not duty lists copied from a job ad."
+    },
+    {
+      "id": "activity",
+      "label": "Recent activity is alive",
+      "weight": 15,
+      "check": "Posts and comments in the last weeks sound like the same person the headline promises."
+    },
+    {
+      "id": "next_step",
+      "label": "One clear next step",
+      "weight": 10,
+      "check": "A visitor knows whether to connect, follow, message, or book - and how."
+    }
+  ]
+}

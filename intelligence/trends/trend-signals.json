@@ -1,0 +1,26 @@
+{
+  "version": "1.0.0",
+  "note": "What a LinkedIn trend is and how it decays. Judged from what the user collects, never scraped.",
+  "signals": [
+    {
+      "signal": "freshness",
+      "meaning": "How new the topic is to your reader's feed, not to the internet."
+    },
+    {
+      "signal": "momentum",
+      "meaning": "Whether peers in your niche are adding substance or only repeating the headline."
+    },
+    {
+      "signal": "crowding",
+      "meaning": "How many identical takes already exist; crowding kills the generic angle, not the topic."
+    },
+    {
+      "signal": "pillar fit",
+      "meaning": "Whether the trend touches a pillar you have proof in. No proof, no post."
+    },
+    {
+      "signal": "decay",
+      "meaning": "News angles decay in days; practice angles decay in quarters. Draft for the right clock."
+    }
+  ]
+}

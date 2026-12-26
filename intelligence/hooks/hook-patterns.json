@@ -1,0 +1,31 @@
+{
+  "version": "1.0.0",
+  "note": "What kind of first line each LinkedIn surface needs. Shapes live in shared/knowledge/hooks.json.",
+  "surfaces": [
+    {
+      "surface": "feed post",
+      "needs": "Two lines that survive the 'see more' cut: reader, tension, or cost named immediately.",
+      "avoid": "Greetings, announcements, 'excited to share'."
+    },
+    {
+      "surface": "carousel cover",
+      "needs": "A promise plus a reason to swipe: the checklist, the mistake list, the before and after.",
+      "avoid": "A title slide that only repeats the topic."
+    },
+    {
+      "surface": "article",
+      "needs": "A headline a searcher would type and a first paragraph that pays it.",
+      "avoid": "Clickbait the article then apologises for."
+    },
+    {
+      "surface": "comment",
+      "needs": "Evidence or a better question in the first sentence.",
+      "avoid": "'Great post' with nothing after it."
+    },
+    {
+      "surface": "connection note",
+      "needs": "The specific reason for connecting, in one breath.",
+      "avoid": "Any pitch, link, or calendar ask."
+    }
+  ]
+}

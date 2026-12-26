@@ -1,0 +1,26 @@
+{
+  "version": "1.0.0",
+  "note": "Where the searchable words go on LinkedIn: profile search first, feed second. Plain language, never stuffed.",
+  "rules": [
+    {
+      "place": "headline",
+      "rule": "Role words a buyer or hiring manager types, plus who you help. Readable by a human first."
+    },
+    {
+      "place": "about",
+      "rule": "The problem and outcome in the reader's vocabulary, inside the first lines."
+    },
+    {
+      "place": "experience",
+      "rule": "Titles and scope in standard terms; outcomes in numbers you can defend."
+    },
+    {
+      "place": "post",
+      "rule": "Topic words in the first lines as plain language. At most a few hashtags readers actually follow."
+    },
+    {
+      "place": "article",
+      "rule": "Headline matches the search phrase; headings carry the sub-questions."
+    }
+  ]
+}
